@@ -67,6 +67,7 @@ A few decisions worth knowing about, especially if you compare extracts across i
 
 Currently supported and tested ruby versions are:
 
+- 4.1 (EOL 31 Mar 2030)
 - 4.0 (EOL 31 Mar 2029)
 - 3.4 (EOL 31 Mar 2028)
 - 3.3 (EOL 31 Mar 2027)

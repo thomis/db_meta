@@ -1,3 +1,12 @@
+## [0.14.4] - 2026-12-27
+
+### Added
+- Added Ruby 4.1 to the supported/tested matrix.
+
+### Changed
+- Release workflow now builds with Ruby 4.1.
+- Update dependencies
+
 ## [0.14.3] - 2026-04-28
 
 ### Changed
